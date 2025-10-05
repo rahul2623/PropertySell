@@ -1,0 +1,103 @@
+.cantainer {
+    width: 100%;
+    background-color: #F8FAFC; /* light gray navbar */
+    height: 4rem;
+    border: none;
+    display: flex;
+
+    .Logo {
+        width: 8rem;
+        height: 4rem;
+        background-color: #E0F2FE; /* soft sky blue */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-weight: bold;
+        color: #0284C7;
+    }
+
+    .nav-links {
+        margin-left: 4rem;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        ul {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 4rem;
+            list-style-type: none;
+
+            li {
+                color: #334155; /* dark gray text */
+                font-weight: 500;
+                cursor: pointer;
+                transition: color 0.3s ease;
+            }
+
+            li:hover {
+                color: #0284C7; /* blue on hover */
+            }
+        }
+    }
+
+    .search {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-left: 4rem;
+
+        input {
+            width: 25rem;
+            text-align: center;
+            height: 3rem;
+            border: 0.15rem none #CBD5E1; /* soft gray */
+            border-radius: 1rem;
+            background-color: #FFFFFF;
+            color: #334155;
+        }
+
+        button {
+            margin-left: 2rem;
+            width: 6rem;
+            height: 2.5rem;
+            background-color: #38BDF8; /* light sky blue */
+            color: #fff;
+            border: none;
+            border-radius: 0.5rem;
+            font-weight: 500;
+            cursor: pointer;
+            transition: background 0.3s ease, transform 0.2s ease;
+        }
+
+        button:hover {
+            background-color: #0EA5E9; /* medium blue */
+            transform: scale(1.05);
+        }
+
+        button:active {
+            background-color: #0369A1; /* deeper blue */
+            transform: scale(0.97);
+        }
+    }
+
+    .user {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-left: 3rem;
+
+        .material-symbols-outlined {
+            font-size: 36px;
+            color: #64748B; /* neutral gray */
+            cursor: pointer;
+            transition: color 0.3s ease, transform 0.2s ease;
+        }
+
+        .material-symbols-outlined:hover {
+            color: #0EA5E9; /* blue highlight */
+            transform: scale(1.2);
+        }
+    }
+}
